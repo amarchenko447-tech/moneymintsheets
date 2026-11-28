@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://amarchenko447-tech.github.io/moneymintsheets/sitemap.xml
